@@ -1,0 +1,7 @@
+[package]
+name = "kustercode/lingua"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+license = "MIT"
+description = "Lightweight localization for Roblox games: fallback chains, interpolation and CLDR plural rules."
